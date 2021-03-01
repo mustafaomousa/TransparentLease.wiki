@@ -126,3 +126,19 @@
 | doors       | integer      | not null     |
 | awd         | boolean      | not null     |
 | cylinders   | integer      | not null     |
+
+
+
+
+## Broker Deal
+| Column Name       | Data Type | Details      |
+|-------------------|-----------|--------------|
+| broker_deal_id    | integer   | pk, not null |
+| broker_id         | integer   | fk, not null |
+| make_id           | integer   | fk, not null |
+| lease_info_id     | integer   | fk, not null |
+| fee               | integer   | not null     |
+| active_month_year | datetime  | not null     |
+| listed            | boolean   | not null     |
+| created_at        | timestamp | not null     |
+| updated_at        | timestamp | not null     |
