@@ -160,3 +160,15 @@
 | listed            | boolean   | not null     |
 | created_at        | timestamp | not null     |
 | updated_at        | timestamp | not null     |
+
+
+
+
+## Deal Alert
+| Column Name   | Data Type | Details      |
+|---------------|-----------|--------------|
+| deal_alert_id | integer   | pk, not null |
+| user_id       | integer   | fk, not null |
+| make_id       | integer   | fk, not null |
+| model_id      | integer   | fk, not null |
+| trim          | varchar   | not null     |
