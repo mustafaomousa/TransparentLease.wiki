@@ -1,2 +1,8 @@
 # Database Schema
-![](https://dbdiagram.io/embed/603d3cc1fcdcb6230b220d57)
+
+
+## State
+| Column Name | Data Type   | Details          |
+|-------------|-------------|------------------|
+| id          | integer     | pk, not null     |
+| category    | varchar(20) | unique, not null |
