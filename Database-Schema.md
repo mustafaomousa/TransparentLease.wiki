@@ -55,6 +55,7 @@
 | user_id         | integer      | pk, not null |
 | username        | varchar(50)  | not null     |
 | email           | varchar(255) | not null     |
+| profile_image   | varchar      | not null     |
 | hashed_password | varbinary    | not null     |
 | header          | varchar(150) | null         |
 | bio             | varchar      | null         |
