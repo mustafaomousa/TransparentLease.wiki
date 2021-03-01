@@ -24,8 +24,8 @@ TransparentLease is a website for brokers/dealers to advertise their lease deals
 * Users can create Deal alerts based on inputted requirements.
 * Users can dismiss Deal alerts once they appear on the main screen upon logging in.
 
-## Broker/Dealer advertising.
+## 5. Broker/Dealer advertising.
 * Broker/Dealers can elect to advertise a certain deal, which gets shared on a timely basis on a users Home Page in correspondence with how many other Broker/Dealers have elected to advertise deals. 
 
-## User/Broker Home Page
+## 6. User/Broker Home Page
 * Users/Dealers/Brokers can access the home page where deals are advertised, newest brokers are advertised, "hot" brokers are advertised, as well as a "locate a deal" bar to search through deals.
