@@ -70,6 +70,7 @@
 | broker_id       | integer   | fk, not null |
 | user_id         | integer   | fk, not null |
 | comment         | varchar   | not null     |
+| pinned          | boolean   | not null     |
 | created_at      | timestamp | not null     |
 | updated_at      | timestamp | not null     |
 
@@ -159,6 +160,7 @@
 | fee               | integer   | not null     |
 | active_month_year | datetime  | not null     |
 | listed            | boolean   | not null     |
+| advertise         | boolean   | not null     |
 | created_at        | timestamp | not null     |
 | updated_at        | timestamp | not null     |
 
