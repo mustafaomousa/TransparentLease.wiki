@@ -4,5 +4,5 @@
 ## State
 | Column Name | Data Type   | Details          |
 |-------------|-------------|------------------|
-| id          | integer     | pk, not null     |
-| category    | varchar(20) | unique, not null |
+| state_id    | integer     | pk, not null     |
+| name        | varchar(50) | unique, not null |
