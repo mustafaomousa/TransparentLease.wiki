@@ -111,3 +111,18 @@
 |-------------|-------------|--------------|
 | style_id    | integer     | pk, not null |
 | name        | varchar(30) | not null     |
+
+
+
+
+## Trim
+| Column Name | Data Type    | Details      |
+|-------------|--------------|--------------|
+| trim_id     | integer      | pk, not null |
+| model_id    | integer      | fk, not null |
+| make_id     | integer      | fk, not null |
+| style_id    | integer      | fk, not null |
+| name        | varchar(100) | not null     |
+| doors       | integer      | not null     |
+| awd         | boolean      | not null     |
+| cylinders   | integer      | not null     |
