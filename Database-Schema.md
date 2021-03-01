@@ -83,3 +83,13 @@
 | reply             | varchar   | not null     |
 | created_at        | timestamp | not null     |
 | updated_at        | timestamp | not null     |
+
+
+
+
+## Make
+| Column Name | Data Type    | Details      |
+|-------------|--------------|--------------|
+| make_id     | integer      | pk, not null |
+| name        | varchar(100) | not null     |
+| luxury      | boolean      | not null     |
