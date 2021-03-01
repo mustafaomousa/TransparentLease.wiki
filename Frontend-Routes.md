@@ -6,9 +6,12 @@ This page displays a login page where a user can toggle between "User Login" and
 
 
 
+
+
 ## /signup
 ### Sign up page
 This page displays a sign up page where a user can toggle between "User Sign Up" and "Broker/Dealer Sign Up"
+
 
 
 
@@ -22,9 +25,51 @@ This page displays a "locate a deal!" bar at the top with broker/dealer advertis
 
 
 
+
 ## /:broker_username
 ### Broker/dealer page
 This page displays a Broker/Dealer Page with the Broker/Dealer's profile image, header, and biography. In the center of the page there will be a responsive table that contains the brokers deal's along with a feature to filter through deal specifics such as "Make". At the bottom of the broker page there will be a "comments" section allowing users to post comments that may consist of questions. Brokers can "pin" and "reply to" specific user comments.
+
+
+
+
+
+
+## /deal/create
+### Deal create page
+This page allows a Dealer/Broker to create a deal that gets posted on their Broker Page. They may also upload a excel or google sheets file based off a provided template to auto populate their deals on their Dealer page.
+
+
+
+
+
+
+
+## /deal/manage
+### Manage deals page
+This page allows a Dealer/Broker to manage deals that have been created as well as elect to "advertise" and "unlist" specific deals. Dealer/Broker's can also modify, update, or delete existing deals.
+
+
+
+
+
+
+
+## /deal/inquiries
+### Deal inquiries page
+This page allows a Dealer/Broker to view inquiries submitted by users on specific deals that they have advertised. 
+
+
+
+
+
+
+
+## /deal/stats
+### Deal inquiries page
+This page allows a Broker/Dealer to view stats in regards to User interactions/inquiries with their Broker/Dealer account.
+
+
 
 
 
