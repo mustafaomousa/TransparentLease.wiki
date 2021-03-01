@@ -129,6 +129,24 @@
 
 
 
+## Lease Info
+| Column Name   | Data Type | Details      |
+|---------------|-----------|--------------|
+| lease_info_id | integer   | pk, not null |
+| broker_id     | integer   | fk, not null |
+| trim_id       | integer   | fk, not null |
+| months        | integer   | not null     |
+| miles_yearly  | integer   | not null     |
+| money_factor  | float     | not null     |
+| residual      | integer   | not null     |
+| msrp          | float     | not null     |
+| discount      | float     | not null     |
+| loyalty       | float     | not null     |
+| lease_cash    | float     | not null     |
+| conquest      | float     | not_null     |
+| payment       | float     | not_null     |
+
+
 
 ## Broker Deal
 | Column Name       | Data Type | Details      |
