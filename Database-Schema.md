@@ -102,3 +102,12 @@
 | model_id    | integer      | pk, not null |
 | make_id     | integer      | fk, not null |
 | name        | varchar(100) | not null     |
+
+
+
+
+## Style
+| Column Name | Data Type   | Details      |
+|-------------|-------------|--------------|
+| style_id    | integer     | pk, not null |
+| name        | varchar(30) | not null     |
