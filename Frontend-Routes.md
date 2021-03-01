@@ -30,6 +30,6 @@ This page displays a Broker/Dealer Page with the Broker/Dealer's profile image, 
 
 
 
-## /:broker_username
-### Broker/dealer page
-This page displays a Broker/Dealer Page with the Broker/Dealer's profile image, header, and biography. In the center of the page there will be a responsive table that contains the brokers deal's along with a feature to filter through deal specifics such as "Make". At the bottom of the broker page there will be a "comments" section allowing users to post comments that may consist of questions. Brokers can "pin" and "reply to" specific user comments.
+## /calculator
+### Lease calculator page
+This page displays a lease calculator page where Users and Broker/Dealer's can calculate a lease based off the required inputs. Users and Broker/Dealers can save a specific lease quote in a pdf format.
