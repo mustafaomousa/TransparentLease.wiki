@@ -48,3 +48,13 @@
 | header          | varchar(150) | null         |
 | bio             | varchar      | null         |
 | created_at      | timestamp    | not null     |
+
+## User Comment
+| Column Name     | Data Type | Details      |
+|-----------------|-----------|--------------|
+| user_comment_id | integer   | pk, not null |
+| broker_id       | integer   | fk, not null |
+| user_id         | integer   | fk, not null |
+| comment         | varchar   | not null     |
+| created_at      | timestamp | not null     |
+| updated_at      | timestamp | not null     |
