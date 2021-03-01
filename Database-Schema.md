@@ -18,6 +18,17 @@
 
 
 
+## Broker Reply
+| Column Name       | Data Type | Details      |
+|-------------------|-----------|--------------|
+| broker_reply_id   | integer   | pk, not null |
+| broker_id         | integer   | fk, not null |
+| broker_comment_id | integer   | fk, not null |
+| reply             | varchar   | not null     |
+| created_at        | timestamp | not null     |
+| updated_at        | timestamp | not null     |
+
+
 ## Broker
 | Column Name     | Data Type    | Details      |
 |-----------------|--------------|--------------|
