@@ -15,3 +15,23 @@
 | city_id     | integer     | pk, not null |
 | state_id    | integer     | fk, not null |
 | name        | varchar(50) | not null     |
+
+
+
+## Broker
+| Column Name     | Data Type    | Details      |
+|-----------------|--------------|--------------|
+| broker_id       | integer      | pk, not null |
+| name            | varchar(100) | not null     |
+| username        | varchar(50)  | not null     |
+| email           | varchar(255) | not null     |
+| hashed_password | varbinary    | not null     |
+| dealer          | boolean      | not null     |
+| address         | varchar      | null         |
+| city_id         | integer      | fk, null     |
+| state_id        | integer      | fk, null     |
+| zip             | integer      | null         |
+| profile_image   | varchar      | null         |
+| header          | varchar(150) | null         |
+| bio             | varchar      | null         |
+| created_at      | timestamp    | not null     |
