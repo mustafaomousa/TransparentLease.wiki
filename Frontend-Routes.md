@@ -15,8 +15,7 @@ This page displays a sign up page where a user can toggle between "User Sign Up"
 
 
 ## /
-### Home p
-age
+### Home page
 This page displays a "locate a deal!" bar at the top with broker/dealer advertisements along the sides. A container will hold a list on the 10 latest "Broker Dealer" listings, while another container will hold a Broker Page that has had the highest amount of comments in the past day named "Hot brokers".
 
 
