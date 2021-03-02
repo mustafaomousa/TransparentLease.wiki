@@ -51,7 +51,6 @@
 
 
 
-
 # Lease Calculator
 * As a registered and authorized User and unregistered and unregistered User, I want to calculate and save a deal.
 > * ## When I'm on the **/calculator** page:
