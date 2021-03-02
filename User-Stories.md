@@ -48,3 +48,12 @@
 > * I would like to be able to create/edit/delete a "Deal Alert" in the "Deal Alert" section of my profile.
 > * ## When I'm on the **/** page and I am a logged in User:
 > * I would like to be able to see and dismiss any "Deal Alerts" I may have set that have become available.
+
+
+
+
+# Lease Calculator
+* As a registered and authorized User and unregistered and unregistered User, I want to calculate and save a deal.
+> * ## When I'm on the **/calculator** page:
+> * I would like to be able to calculate a "Deal" after being calculated using the required inputs.
+> * I would like to be able to save a "Deal" in pdf format after being calculated using the required inputs.
