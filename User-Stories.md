@@ -15,5 +15,5 @@
 > * I would like to be able to enter my username and password in order to login.
 > * ## When I'm on the **/login** page and indicate I am a Dealer/Broker:
 > * I would like to be able to enter my username and password in order to login.
-> * When I input invalid data into the login form:
-> > * I would like the form to inform me of the errors that have been encountered that way I may correct my inputs.
+> * ## When I input invalid data into the login form:
+> * I would like the form to inform me of the errors that have been encountered that way I may correct my inputs.
