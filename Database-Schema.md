@@ -22,6 +22,7 @@
 | Column Name       | Data Type | Details      |
 |-------------------|-----------|--------------|
 | broker_reply_id   | integer   | pk, not null |
+| user_comment_id   | integer   | fk, not null |
 | broker_id         | integer   | fk, not null |
 | reply             | varchar   | not null     |
 | created_at        | timestamp | not null     |
@@ -32,9 +33,6 @@
 | Column Name     | Data Type    | Details      |
 |-----------------|--------------|--------------|
 | broker_id       | integer      | pk, not null |
-| name            | varchar(100) | not null     |
-| username        | varchar(50)  | not null     |
-| email           | varchar(255) | not null     |
 | hashed_password | varbinary    | not null     |
 | dealer          | boolean      | not null     |
 | address         | varchar      | null         |
@@ -52,12 +50,19 @@
 | Column Name     | Data Type    | Details      |
 |-----------------|--------------|--------------|
 | user_id         | integer      | pk, not null |
+| name            | varchar(100) |     null     |
 | username        | varchar(50)  | not null     |
 | email           | varchar(255) | not null     |
-| profile_image   | varchar      | not null     |
+| profile_image   | varchar      |     null     |
 | hashed_password | varbinary    | not null     |
 | header          | varchar(150) | null         |
 | bio             | varchar      | null         |
+| broker          | boolean      | not null     |
+| dealer          | boolean      | not null     |
+| address         | varchar      | null         |
+| city            | varchar      | not null     |
+| state           | varchar      |  not null    |
+| zip             | integer      | null         |
 | created_at      | timestamp    | not null     |
 
 
