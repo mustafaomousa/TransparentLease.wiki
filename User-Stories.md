@@ -24,7 +24,7 @@
 > * ## When I'm on the **/deal/create** page and I am a logged in Dealer/Broker:
 > * I would like to be able to enter deal information to create a "Broker Deal".
 > * ## When I'm on the **/deal/manage** page and I am a logged in Dealer/Broker:
-> * I would like to be able to edit/delete/snooze deal information.
+> * I would like to be able to edit/delete/snooze/advertise deal information.
 * As a registered and authorized User, I want to inquire and pin specific "Broker Deals" that are displayed on a "Broker's Page"
 > * ## When I'm on the **/:broker_username** page and I am a logged in User:
 > * I would like to be able to submit an "inquiry" on specific "Broker Deals" by selecting "Inquire" next to the deal in the Deal Chart.
@@ -38,3 +38,13 @@
 * As a registered and authorized Dealer/Broker, I want to be able to reply and pin "User comments" on my "Broker Page"
 > * ## When I'm on the **/:broker_username** page that I am the owner of and I'm a logged in Dealer/Broker:
 > * I would like to be able to pin/reply "User Comments".
+
+
+
+
+# Deal Alerts
+* As a registered and authorized User, I want to create/edit/delete "Deal Alerts".
+> * ## When I'm on the **/:username** page and I am a logged in User:
+> * I would like to be able to create/edit/delete a "Deal Alert" in the "Deal Alert" section of my profile.
+> * ## When I'm on the **/** page and I am a logged in User:
+> * I would like to be able to see and dismiss any "Deal Alerts" I may have set that have become available.
