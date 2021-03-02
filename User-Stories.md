@@ -17,3 +17,14 @@
 > * I would like to be able to enter my username and password in order to login.
 > * ## When I input invalid data into the login form:
 > * I would like the form to inform me of the errors that have been encountered that way I may correct my inputs.
+
+
+# Broker Deals
+* As a registered and authorized Dealer/Broker, I want to create/edit/delete "Broker Deals" that are displayed on my "Broker Page"
+> * ## When I'm on the **/deal/create** page and I am a logged in Dealer/Broker:
+> * I would like to be able to enter deal information to create a "Broker Deal".
+> * ## When I'm on the **/deal/manage** page and I am a logged in Dealer/Broker:
+> * I would like to be able to edit/delete/snooze deal information.
+* As a registered and authorized User, I want to inquire and pin specific "Broker Deals" that are displayed on a "Broker's Page"
+> * ## When I'm on the **/:broker_username** page and I am a logged in User:
+> * I would like to be able to submit an "inquiry" on specific "Broker Deals" by selecting "Inquire" next to the deal in the Deal Chart.
