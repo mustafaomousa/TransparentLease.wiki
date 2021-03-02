@@ -28,3 +28,13 @@
 * As a registered and authorized User, I want to inquire and pin specific "Broker Deals" that are displayed on a "Broker's Page"
 > * ## When I'm on the **/:broker_username** page and I am a logged in User:
 > * I would like to be able to submit an "inquiry" on specific "Broker Deals" by selecting "Inquire" next to the deal in the Deal Chart.
+
+
+
+# Comments
+* As a registered and authorized User, I want to create/edit/delete "User Comments" that are displayed on a "Broker's Page"
+> * ## When I'm on the **/:broker_username** page and I am a logged in User:
+> * I would like to be able to submit/edit/delete a comment in the "Broker Comments" section at the bottom of the "Broker Page".
+* As a registered and authorized Dealer/Broker, I want to be able to reply and pin "User comments" on my "Broker Page"
+> * ## When I'm on the **/:broker_username** page that I am the owner of and I'm a logged in Dealer/Broker:
+> * I would like to be able to pin/reply "User Comments".
